@@ -24,5 +24,6 @@ public class MessageConstant {
     public static final String DISH_BE_RELATED_BY_SETMEAL = "当前菜品关联了套餐,不能删除";
     public static final String ORDER_STATUS_ERROR = "订单状态错误";
     public static final String ORDER_NOT_FOUND = "订单不存在";
-
+    public static final String SETMEAL_DISHES_STOP_SELLING = "套餐内包含未起售的菜品,无法起售";
+    public static final String DISH_BE_STOPED_BY_SETMEAL = "当前菜品被套餐关联，不能起售";
 }
