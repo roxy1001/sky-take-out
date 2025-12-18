@@ -11,3 +11,9 @@ sky:
     access-key-id: LTAI5tBs2ATUDHDryD7C85mS
     access-key-secret: MoqhGi4sNDBC2xVcSOoNOtAuzI99U3
     bucket-name: newjavaweb-ai
+
+  redis:
+    host: localhost
+    port: 6379
+#    password: 123456
+    database: 10
