@@ -42,7 +42,7 @@ public class DishController {
 
         //清理缓存数据
         String key = "dish_" + dishDTO.getCategoryId();
-        cleanCache( key);
+        cleanCache(key);
 
         return Result.success();
     }
