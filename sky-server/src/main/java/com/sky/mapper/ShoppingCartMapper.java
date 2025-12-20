@@ -37,7 +37,7 @@ public interface ShoppingCartMapper {
 
 
     /**
-     * 根据用户id查询购物车数据
+     * 根据用户id删除购物车数据
      * @param userId
      * @return
      */
@@ -50,4 +50,12 @@ public interface ShoppingCartMapper {
      */
     @Delete("delete from shopping_cart where id = #{id}")
     void deleteById(Long id);
+
+    /**
+     * 批量插入购物车数据
+     *
+     * @param shoppingCartList
+     */
+    void insertBatch(List<ShoppingCart> shoppingCartList);
+
 }
